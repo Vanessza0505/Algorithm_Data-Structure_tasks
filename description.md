@@ -1,4 +1,4 @@
-# Algorithms_tasks
-Algorithms tasks programmed in Python 
+# Algorithm & Data Structure tasks
+Algorithm & Data Structure tasks programmed in Python 
 
 
