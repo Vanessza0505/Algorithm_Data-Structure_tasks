@@ -2,7 +2,7 @@
 Algorithm & Data Structure tasks programmed in Python 
 
 Algorithms and Data Structure tasks, which can be found here:
-  1. Binary tree + search
+  1. Binary search tree
   2. Binary search
   3. Timsort (python built-in sort() function)
   4. Two pointers: for example:
