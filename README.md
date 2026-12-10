@@ -10,3 +10,4 @@ Algorithms and Data Structure tasks, which can be found here:
      - returns: true, 20 + 50 is 70
   5. Rabin-Karp + hashmap
 
+All of the code was written by Vanessa0505 and AppreacherOne at the same time, then committed by Vanessa0505
